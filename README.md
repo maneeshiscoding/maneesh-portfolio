@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 👨‍💻 Maneesh Kumar | Interactive Developer Portfolio
 
-## Getting Started
+An interactive personal portfolio built with **Next.js**, showcasing my professional journey, technical expertise, work experience, projects, and achievements.
 
-First, run the development server:
+Unlike traditional portfolio websites, this project starts with an interactive terminal interface where visitors can explore my profile using commands. They can then switch to the conventional portfolio experience to explore more about me.
+
+## 📸 Screenshots
+
+### 💻 Interactive Terminal
+
+The portfolio initially welcomes visitors with an interactive terminal interface, allowing them to explore my professional profile through predefined commands.
+
+![Interactive Terminal](screenshots/terminal.png)
+
+### 🌐 Main Portfolio Website
+
+Type `exit` in the terminal and press Enter to enter the main portfolio website.
+
+![Main Portfolio Website](screenshots/homepage.png)
+
+## ✨ Key Features
+
+### Interactive Terminal
+- Terminal-inspired landing experience.
+- Explore personal and professional information using predefined commands.
+- Discover skills, experience, projects, and background.
+- Type `exit` and press Enter to switch to the main portfolio.
+
+### Personal Portfolio
+- **About Me:** Professional introduction and background.
+- **Technical Skills:** Programming languages, frameworks, and development tools.
+- **Work Experience:** Professional experience and career journey.
+- **Projects:** Academic, freelance, and professional projects.
+- **Education:** Academic background and qualifications.
+- **Contact:** Connect with me professionally.
+
+### Availability Status
+- Interactive professional availability indicator.
+- Green status for Open to Work.
+- Red status for Not Open to Work.
+- Makes current professional availability easy to identify.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React-based web framework |
+| React.js | Component-based UI development |
+| TypeScript | Type-safe JavaScript development |
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+- Node.js
+- npm, yarn, pnpm, or bun
+- Git
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/maneeshiscoding/maneesh-portfolio.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd mane esh-portfolio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**5. Open in your browser**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Project Structure
 
-## Learn More
+```text
+├── app/                 # Application routes and pages
+├── public/              # Static assets
+├── screenshots/         # Portfolio screenshots
+├── components/          # Reusable UI components (if applicable)
+├── package.json         # Project dependencies and scripts
+└── README.md
+```
 
-To learn more about Next.js, take a look at the following resources:
+*The structure above is illustrative; actual folders may vary.*
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Project Objectives
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Create a unique and interactive developer portfolio.
+- Experiment with terminal-inspired user interfaces.
+- Showcase professional experience and technical expertise.
+- Build an engaging experience for recruiters and developers.
+- Strengthen modern frontend development skills.
 
-## Deploy on Vercel
+## 🌐 Live Portfolio
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Visit:** [Add your live portfolio URL here]
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+⭐ Thanks for visiting my portfolio! Explore my profile through the interactive terminal or switch to the traditional website experience.
