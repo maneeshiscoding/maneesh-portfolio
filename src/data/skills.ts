@@ -1,7 +1,7 @@
 import { industrialProject, modules, projects } from "./projects";
 
 /** The ones that drop into the box. */
-export const coreSkills = ["PHP", "Laravel", "PostgreSQL", "REST APIs", "CodeIgniter", "Go", "Node.js", "Redis", "JavaScript", "Docker", "Linux", "AWS"];
+export const coreSkills = ["PHP", "C++", "Laravel", "PostgreSQL", "REST APIs", "CodeIgniter", "Go", "Node.js", "Redis", "JavaScript", "Docker", "Linux", "AWS"];
 
 export const skillGroups = [
   { name: "Programming languages", skills: ["PHP", "Go", "C++", "Python", "SQL", "JavaScript"] },
