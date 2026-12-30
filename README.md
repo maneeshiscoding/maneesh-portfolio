@@ -1,120 +1,89 @@
-# 👨‍💻 Maneesh Kumar | Interactive Developer Portfolio
+# Maneesh Kumar: Developer Portfolio
 
-An interactive personal portfolio built with **Next.js**, showcasing my professional journey, technical expertise, work experience, projects, and achievements.
+A single-page portfolio for Maneesh Kumar, Software Engineer focused on backend development and FinTech. The design follows the BraveSyntax visual identity (emerald, mint, black ink, heavy Geist headings, coloured paper, tags on ropes) with its own layout and interactions.
 
-Unlike traditional portfolio websites, this project starts with an interactive terminal interface where visitors can explore my profile using commands. They can then switch to the conventional portfolio experience to explore more about me.
+## What is on the page
 
-## 📸 Screenshots
+Home, About, Professional Experience, Featured Industrial Project (Value Research), Personal and Client Projects, Technical Skills, Engineering Highlights, DSA and Continuous Learning, Education, Contact.
 
-### 💻 Interactive Terminal
+These parts are interactive:
 
-The portfolio initially welcomes visitors with an interactive terminal interface, allowing them to explore my professional profile through predefined commands.
+- **Request panel** in the hero: pick a request and read Maneesh's profile as a JSON response. It shows data from this project and calls no server.
+- **Platform map** in the featured project: five products hanging from the layer they share, each with its details.
+- **Skill box**: the core skills drop in as balls and can be thrown around.
+- **Skill filter**: shows which skills were used where.
 
-![Interactive Terminal](screenshots/terminal.png)
+The menu, the hero panel, the photo and the highlight tags swing while scrolling and can be pushed. All of this stops for visitors who prefer reduced motion.
 
-### 🌐 Main Portfolio Website
+## Technologies
 
-Type `exit` in the terminal and press Enter to enter the main portfolio website.
+Next.js (App Router), React, TypeScript, Tailwind CSS, Lucide icons, Geist font. No database, no API keys, no animation library.
 
-![Main Portfolio Website](screenshots/homepage.png)
+## Install and run
 
-## ✨ Key Features
-
-### Interactive Terminal
-- Terminal-inspired landing experience.
-- Explore personal and professional information using predefined commands.
-- Discover skills, experience, projects, and background.
-- Type `exit` and press Enter to switch to the main portfolio.
-
-### Personal Portfolio
-- **About Me:** Professional introduction and background.
-- **Technical Skills:** Programming languages, frameworks, and development tools.
-- **Work Experience:** Professional experience and career journey.
-- **Projects:** Academic, freelance, and professional projects.
-- **Education:** Academic background and qualifications.
-- **Contact:** Connect with me professionally.
-
-### Availability Status
-- Interactive professional availability indicator.
-- Green status for Open to Work.
-- Red status for Not Open to Work.
-- Makes current professional availability easy to identify.
-
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
-|---|---|
-| Next.js | React-based web framework |
-| React.js | Component-based UI development |
-| TypeScript | Type-safe JavaScript development |
-
-## 🚀 Getting Started
-
-Follow these steps to run the project locally.
-
-### Prerequisites
-
-- Node.js
-- npm, yarn, pnpm, or bun
-- Git
-
-### Installation
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/maneeshiscoding/maneesh-portfolio.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd mane esh-portfolio
-```
-
-**3. Install dependencies**
+Needs Node.js 20.9 or newer.
 
 ```bash
 npm install
-```
-
-**4. Start the development server**
-
-```bash
 npm run dev
 ```
 
-**5. Open in your browser**
+Open http://localhost:3000.
 
-```text
-http://localhost:3000
+## Production build
+
+```bash
+npm run build
+npm start
 ```
 
-## 📁 Project Structure
+Checks: `npm run lint` and `npm run typecheck`.
 
-```text
-├── app/                 # Application routes and pages
-├── public/              # Static assets
-├── screenshots/         # Portfolio screenshots
-├── components/          # Reusable UI components (if applicable)
-├── package.json         # Project dependencies and scripts
-└── README.md
+## Folders
+
+```
+public/
+  documents/     resume PDF goes here
+  icons/         site icon
+  images/        photo
+src/
+  app/           page, metadata, share image, sitemap, robots
+  components/    buttons, header, footer and the interactive parts
+  sections/      one file for each section of the page
+  data/          all the text and links
+  styles/        colours, type and base styles
 ```
 
-*The structure above is illustrative; actual folders may vary.*
+## Add or replace the resume
 
-## 🎯 Project Objectives
+1. Save the PDF as `public/documents/Maneesh-Kumar-Resume.pdf`.
+2. Build again (on Vercel, commit the file and it rebuilds).
 
-- Create a unique and interactive developer portfolio.
-- Experiment with terminal-inspired user interfaces.
-- Showcase professional experience and technical expertise.
-- Build an engaging experience for recruiters and developers.
-- Strengthen modern frontend development skills.
+The buttons say "Request Resume" and open an email until that file exists. After that they say "Download Resume" and download it. To use another file name, change `resumeFile` in `src/data/profile.ts`.
 
-## 🌐 Live Portfolio
+## Update the content
 
-**Visit:** [Add your live portfolio URL here]
+| To change | Edit |
+|---|---|
+| Name, email, phone, links, About text, learning, education, contact, menu | `src/data/profile.ts` |
+| Jobs and highlight numbers | `src/data/experience.ts` |
+| Value Research modules and other projects | `src/data/projects.ts` |
+| Skill groups and the filter | `src/data/skills.ts` |
+| Hero request panel | `src/data/api-demo.ts` |
+| Page title and search description | `src/data/site.ts` |
+| Photo | Replace `public/images/maneesh-kumar.webp` (square) |
+| Words on the moving tapes | `tapes` in `src/data/profile.ts` |
+| Colours | `src/components/tones.ts` and the `@theme` block in `src/styles/globals.css` |
 
----
+To add a project, copy an entry in the `projects` list. Leave `links` empty when there is no public link, and set `upcoming: true` for something not built yet. The grid is laid out for five projects: adjust `SPAN`, `TONE` and `LEAN` in `src/sections/Projects.tsx` when the number changes.
 
-⭐ Thanks for visiting my portfolio! Explore my profile through the interactive terminal or switch to the traditional website experience.
+## Deploy on Vercel
+
+1. Push this folder to a GitHub repository.
+2. In Vercel choose **Add New > Project** and import the repository. The defaults are right for Next.js.
+3. Press **Deploy**.
+4. With a custom domain, add `NEXT_PUBLIC_SITE_URL` (for example `https://example.com`) under **Settings > Environment Variables**, then redeploy. It sets the address used by search engines and the share image.
+
+## Before publishing
+
+Maneesh should confirm: the email and phone may be public, the numbers in Engineering Highlights, the technologies listed for GNIC and Hotel The Grand, and that the linked GitHub repositories are fine to share.
